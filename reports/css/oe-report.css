@@ -910,6 +910,14 @@ a.kw:hover {
   color: var(--oe-black);
 }
 
+.wilson-review__quote p {
+  margin: 0;
+}
+
+.wilson-review__quote p + p {
+  margin-top: 0.85rem;
+}
+
 .wilson-review__prompts {
   list-style: none;
   margin: 1rem 0 0;
@@ -2694,6 +2702,10 @@ body.lightbox-open {
   white-space: pre;
   tab-size: 2;
   -webkit-overflow-scrolling: touch;
+}
+
+.code-panel__body--wrap {
+  white-space: pre-wrap;
 }
 
 .code-panel__body code {

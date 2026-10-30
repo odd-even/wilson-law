@@ -6,6 +6,31 @@ Format: `YYYY-MM-DD` · short title · what happened · artifacts / next
 
 ---
 
+## 2026-10-30
+
+- **Process drop** — SEO overview + AI prompt run. Search Visibility Score **89% (Great)** unchanged · metadata 4/4 · alt 21/21.
+- **AI run** — Oct 30, 7:27 AM. OpenAI **5/10** (was 6/10). Schedule-a-meeting prompt now a hit. Lost branded LLC and non-branded Roanoke closing. Second model on the same run **3/10** (hit branded LLC; missed schedule).
+- **Still out** — Form & button conversions. Not encrypted to the hub.
+- **Forms filed** — Oct 1–30: submissions **9** (Squarespace −10%; was 11 in the September report), button clicks **32** (Squarespace −26%; was 41). No per-page CVR on the screen.
+- **October report encrypted** — Hub lists Aug + Sept + Oct. Password `Wilson2026`. Live Pages URL updates on push.
+- **Listing description added** — Recommended Google Business paragraph (Roanoke, 24018, 24014, closings, wills/trusts/POA) filed in the October report. Not yet pasted on the listing.
+- **Listing description final** — Dropped the 20-year staff line and the ZIP numbers. Final paragraph is in the October report.
+- **Listing description live** — Pasted on the Google Business profile. October report marked done.
+- **Practice Areas live** — Opening lines on Real Estate (Roanoke closings) and Estate Planning (wills, trusts, powers of attorney) are on dougwilsonlaw.com/practice-areas. Before/after filed in the October report.
+- **Practice Areas note** — New lines were added as the first paragraph. Original copy was kept. Report after-columns updated.
+
+---
+
+## 2026-10-29
+
+- **October kickoff** — `monthly-reports/2026-10.md` + local HTML shell `reports/src/2026-10-digital-presence.html`. September anchors only. No filler October metrics. Not encrypted to the hub.
+- **Process drop** — 7 PNGs → WebP. Traffic Sep 30–Oct 29: visits **529** (Squarespace badge 0%; +15% vs September report’s 460), unique 502, pageviews 850, bounce 66.98%. Sources: Direct 332, Google 127, Tor exit 36, Bing 12, Other 22. Pages: Home 443, Practice Areas 143, Contact 138, About 127.
+- **GBP May–Oct** — Interactions **1,106** · views **5,392** · searches **667**. Mix 62% search mobile / 29% search desktop / ~8% Maps. Rating **4.2★ / 24**. Top term real estate attorney roanoke va 263; wilson law firm 79 (was 37). Profile-improved card: last month 1,004 views (−1.9%), 183 interactions (+16.6%).
+- **Not in the pack** — AI run, SEO score, form conversions, GBP calls/directions/website clicks.
+- **Next** — Those three screens, then encrypt onto the hub.
+
+---
+
 ## 2026-09-21
 
 - **September kickoff** — Tracker + `monthly-reports/2026-09.md` skeleton (no filler metrics).

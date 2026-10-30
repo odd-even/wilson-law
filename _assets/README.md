@@ -60,3 +60,13 @@ Optional month subfolders later if volume grows (`gbp/2026-08/…`). For now, fl
 | 2026-08-25 | `squarespace/2026-08-25_ai-prompt-probate-roanoke-hit.png` | squarespace | findings/2026-08-ai-prompt-probate-hit.md, monthly-reports/2026-08.md, reports/2026-08-digital-presence.html |
 | 2026-08-25 | `misc/SEO_Report_Legacy-Advisors_R3_design-ref.pdf` | misc | reports design system |
 | 2026-08-25 | `misc/report-design-ref/*.png` | misc | design reference frames |
+| 2026-10-29 | `squarespace/2026-10-29_traffic-last-30-days.webp` | squarespace | monthly-reports/2026-10.md, reports/src/2026-10-digital-presence.html |
+| 2026-10-29 | `squarespace/2026-10-29_traffic-sources.webp` | squarespace | monthly-reports/2026-10.md, reports/src/2026-10-digital-presence.html |
+| 2026-10-29 | `squarespace/2026-10-29_engagement-site-content.webp` | squarespace | monthly-reports/2026-10.md, reports/src/2026-10-digital-presence.html |
+| 2026-10-29 | `gbp/2026-10-29_gbp-performance-overview.webp` | gbp | monthly-reports/2026-10.md, reports/src/2026-10-digital-presence.html |
+| 2026-10-29 | `gbp/2026-10-29_gbp-performance-discovery.webp` | gbp | monthly-reports/2026-10.md, reports/src/2026-10-digital-presence.html |
+| 2026-10-29 | `gbp/2026-10-29_gbp-serp-manager-overview.webp` | gbp | monthly-reports/2026-10.md, reports/src/2026-10-digital-presence.html |
+| 2026-10-29 | `gbp/2026-10-29_gbp-profile-last-month.webp` | gbp | monthly-reports/2026-10.md, reports/src/2026-10-digital-presence.html |
+| 2026-10-30 | `squarespace/2026-10-30_seo-ai-visibility-overview.webp` | squarespace | monthly-reports/2026-10.md, reports/src/2026-10-digital-presence.html |
+| 2026-10-30 | `squarespace/2026-10-30_ai-visibility-prompt-run.webp` | squarespace | monthly-reports/2026-10.md, reports/src/2026-10-digital-presence.html |
+| 2026-10-30 | `squarespace/2026-10-30_form-button-conversions.webp` | squarespace | monthly-reports/2026-10.md, reports/src/2026-10-digital-presence.html |

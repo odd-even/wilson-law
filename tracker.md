@@ -1,8 +1,8 @@
 # Tracker — Wilson Law Digital Presence
 
-**Last updated:** 2026-09-21  
+**Last updated:** 2026-10-30  
 **Current engagement:** Digital Presence + SEO Review  
-**Report month:** September 2026 (shipped)
+**Report month:** October 2026 (complete)
 
 ---
 
@@ -13,9 +13,12 @@
 | Access | Ready | GBP + Squarespace + GA4 + GSC |
 | August report | Live | Hub + gated HTML |
 | September report | Live | MoM HTML + WebP evidence |
-| Hub | Live | Aug + Sept · password `Wilson2026` |
+| October report | Complete | Visits 529 · forms 9 · SEO 89% · OpenAI 5/10 · encrypted |
+| Hub | Ready | Aug + Sept + Oct · password `Wilson2026` · live URL updates on push |
 | Contact disclaimer live | Done | Live on /contact |
 | llms.txt | Done | Published |
+| Listing description | Done | Live on the Google Business profile |
+| Practice Areas copy | Done | Live on /practice-areas |
 | Vendor inventory | Open | Still waiting on list |
 
 ## Share
@@ -24,7 +27,9 @@
 - Password: `Wilson2026`
 - Local preview: http://127.0.0.1:8899/preview.html
 
-## October — need next
+## November — need next
 
-1. October screenshot pack (same Squarespace + GBP views)
-2. Optional: vendors / review ownership / GA4 access confirm
+1. Same Squarespace + GBP screenshot pack
+2. Watch forms against October’s 9 (Oct 1–30)
+3. Re-run AI Visibility against OpenAI 5/10
+4. Still open from the audit: vendor list, who replies to reviews
