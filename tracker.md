@@ -38,8 +38,7 @@
 ## December — action plan
 
 1. Review request after every closing (link + wording from O+E)
-2. Contact form → thank-you page key event + phone taps in GA4
-3. Estate planning page + listing services/posts
-4. LegalService structured data with sameAs links
-5. Monthly listing posts
-6. Still open: vendor list, who replies to reviews
+2. Estate planning page + listing services/posts
+3. LegalService structured data with sameAs links
+4. Monthly listing posts
+5. Still open: vendor list, who replies to reviews
