@@ -38,6 +38,6 @@
 ## December — action plan
 
 1. Review request after every closing (firm staff)
-2. Estate planning page + listing services/posts
+2. Estate planning page + listing services (recommended)
 3. LegalService structured data with sameAs links
 4. Still open: vendor list, who replies to reviews
