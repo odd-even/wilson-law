@@ -39,5 +39,5 @@
 
 1. Review request after every closing (firm staff)
 2. Estate planning page + listing services (recommended)
-3. LegalService structured data with sameAs links
+3. Firm confirms LinkedIn / Facebook / BBB (fix Facebook Suite 1 → 3) · then O+E corrects site schema + sameAs
 4. Still open: vendor list, who replies to reviews
