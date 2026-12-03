@@ -3,7 +3,7 @@
 **Date:** 2026-08-25  
 **Prompt:** “How do I schedule a meeting with an attorney at Wilson Law Firm?”  
 **Type:** Branded · OpenAI result: **not mentioned** (✗)  
-**Asset:** `_assets/squarespace/2026-08-25_ai-prompt-schedule-meeting-miss.png`  
+**Asset:** `_assets/2026-08/squarespace/2026-08-25_ai-prompt-schedule-meeting-miss.png`  
 **Related:** `findings/2026-08-ai-visibility.md`
 
 ## What ChatGPT did

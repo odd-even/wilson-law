@@ -2,7 +2,7 @@
 
 **Period:** Jul 27 – Aug 25, 2026  
 **Source:** Squarespace Analytics → Engagement → Form & Button Conversions  
-**Asset:** `_assets/squarespace/2026-08-25_form-button-conversions.png`
+**Asset:** `_assets/2026-08/squarespace/2026-08-25_form-button-conversions.png`
 
 ## KPIs
 

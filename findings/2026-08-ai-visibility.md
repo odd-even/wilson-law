@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-25  
 **Source:** Squarespace → SEO → AI Visibility  
-**Asset:** `_assets/squarespace/2026-08-25_ai-visibility-openai-run.png`  
+**Asset:** `_assets/2026-08/squarespace/2026-08-25_ai-visibility-openai-run.png`  
 **Last run:** Aug 25, 2026, 7:57 AM · OpenAI column only · 20 AI credits remaining
 
 ## Baseline scorecard

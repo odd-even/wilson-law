@@ -2,7 +2,7 @@
 
 **Period:** Jul 27 – Aug 25, 2026  
 **Source:** Squarespace Analytics → Traffic  
-**Asset:** `_assets/squarespace/2026-08-25_traffic-last-30-days.png`
+**Asset:** `_assets/2026-08/squarespace/2026-08-25_traffic-last-30-days.png`
 
 ## KPIs
 

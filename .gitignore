@@ -9,8 +9,8 @@ __pycache__/
 *.pyc
 .cursor/
 reports/encrypted/
-# Editable plaintext — never publish; re-encrypt into reports/*.html for Pages
-reports/src/
+# Plaintext HTML is tracked in this private workspace so another machine can keep editing.
+# Publish only the encrypted copies in reports/*.html to the public pages repo.
 reports/preview.html
 reports/preview-mobile.html
 

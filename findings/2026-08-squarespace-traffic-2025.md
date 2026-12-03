@@ -2,7 +2,7 @@
 
 **Period:** Jan 1 – Dec 31, 2025 (Squarespace “Last Year”)  
 **Source:** Squarespace Analytics → Traffic  
-**Asset:** `_assets/squarespace/2026-08-25_traffic-last-year-2025.png`  
+**Asset:** `_assets/2026-08/squarespace/2026-08-25_traffic-last-year-2025.png`  
 **Captured:** 2026-08-25
 
 ## KPIs

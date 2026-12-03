@@ -33,4 +33,4 @@ Website: https://www.dougwilsonlaw.com/
 - [Contact Wilson Law Firm](https://www.dougwilsonlaw.com/contact): Non-confidential inquiries; contacting the firm online does not by itself create an attorney-client relationship.
 ```
 
-**Status:** Published (screenshot `_assets/squarespace/2026-09-21_llms-txt-settings.webp`). Format follows [llmstxt.org](https://llmstxt.org/) as referenced by Squarespace Help.
+**Status:** Published (screenshot `_assets/2026-09/squarespace/2026-09-21_llms-txt-settings.webp`). Format follows [llmstxt.org](https://llmstxt.org/) as referenced by Squarespace Help.

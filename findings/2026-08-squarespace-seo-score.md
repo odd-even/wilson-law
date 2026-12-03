@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-25  
 **Source:** Squarespace → SEO / AI Visibility (dashboard)  
-**Asset:** `_assets/squarespace/2026-08-25_seo-ai-visibility-overview.png`
+**Asset:** `_assets/2026-08/squarespace/2026-08-25_seo-ai-visibility-overview.png`
 
 ## Search Visibility Score
 

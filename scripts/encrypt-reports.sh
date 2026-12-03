@@ -16,6 +16,7 @@ npx --yes staticrypt \
   reports/src/2026-08-digital-presence.html \
   reports/src/2026-09-digital-presence.html \
   reports/src/2026-10-digital-presence.html \
+  reports/src/2026-11-digital-presence.html \
   reports/src/dashboard.html \
   reports/src/index.html \
   -p "$STATICRYPT_PASSWORD" \
@@ -35,6 +36,7 @@ npx --yes staticrypt \
 cp reports/encrypted/2026-08-digital-presence.html reports/2026-08-digital-presence.html
 cp reports/encrypted/2026-09-digital-presence.html reports/2026-09-digital-presence.html
 cp reports/encrypted/2026-10-digital-presence.html reports/2026-10-digital-presence.html
+cp reports/encrypted/2026-11-digital-presence.html reports/2026-11-digital-presence.html
 cp reports/encrypted/dashboard.html reports/dashboard.html
 cp reports/encrypted/index.html reports/index.html
 # Site root entry → reports hub (hub lives next to monthly reports)

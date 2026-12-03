@@ -3,7 +3,7 @@
 **Date:** 2026-08-25  
 **Prompt:** “Does Wilson Law Firm handle probate and estate administration for families in the Roanoke area?”  
 **Type:** Branded · OpenAI result: **Mentioned** (✓)  
-**Asset:** `_assets/squarespace/2026-08-25_ai-prompt-probate-roanoke-hit.png`  
+**Asset:** `_assets/2026-08/squarespace/2026-08-25_ai-prompt-probate-roanoke-hit.png`  
 **Related:** `findings/2026-08-ai-visibility.md` · `findings/2026-08-ai-prompt-schedule-miss.md`
 
 ## What ChatGPT did

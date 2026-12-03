@@ -15,7 +15,7 @@
 | Contact | Contact disclaimer **approved** 2026-09-21 — update site to proposed HTTPS-safe copy. See `inputs/wilson-priorities-2026-09.md`. | Med | Approved · implement |
 | Organic brand SERP | #1 for “wilson law firm roanoke, va” with sitelinks | Positive | Noted |
 
-**Asset:** `_assets/gbp/2026-08-25_gbp-serp-manager-overview.png` (full-res 2694×2446 · replaced chat-compressed copy 2026-08-25)
+**Asset:** `_assets/2026-08/gbp/2026-08-25_gbp-serp-manager-overview.png` (full-res 2694×2446 · replaced chat-compressed copy 2026-08-25)
 
 ## Google Business Profile (from manager SERP screenshot)
 

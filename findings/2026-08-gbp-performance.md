@@ -4,10 +4,10 @@
 **Source:** Google Business Profile → Performance  
 **Period:** Mar 2026 – Aug 2026  
 **Assets:**
-- `_assets/gbp/2026-08-25_gbp-performance-overview.png`
-- `_assets/gbp/2026-08-25_gbp-performance-calls.png`
-- `_assets/gbp/2026-08-25_gbp-performance-directions.png`
-- `_assets/gbp/2026-08-25_gbp-performance-website-clicks.png`
+- `_assets/2026-08/gbp/2026-08-25_gbp-performance-overview.png`
+- `_assets/2026-08/gbp/2026-08-25_gbp-performance-calls.png`
+- `_assets/2026-08/gbp/2026-08-25_gbp-performance-directions.png`
+- `_assets/2026-08/gbp/2026-08-25_gbp-performance-website-clicks.png`
 
 ## Snapshot
 

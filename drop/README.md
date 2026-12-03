@@ -20,13 +20,13 @@ Chat compresses images. Files dropped in this folder stay full resolution.
 
 | If the screenshot is… | It goes to |
 |------------------------|------------|
-| Google Business Profile / Maps listing | `_assets/gbp/` |
-| Google reviews / reply UI | `_assets/reviews/` |
-| Squarespace (pages, SEO, traffic, AI Visibility) | `_assets/squarespace/` |
-| Google Search Console | `_assets/gsc/` |
-| Google Analytics | `_assets/ga4/` |
-| Vendor / tool invoices or dashboards | `_assets/vendors/` |
-| Anything else | `_assets/misc/` |
+| Google Business Profile / Maps listing | `_assets/YYYY-MM/gbp/` |
+| Google reviews / reply UI | `_assets/YYYY-MM/reviews/` |
+| Squarespace (pages, SEO, traffic, AI Visibility) | `_assets/YYYY-MM/squarespace/` |
+| Google Search Console | `_assets/YYYY-MM/gsc/` |
+| Google Analytics | `_assets/YYYY-MM/ga4/` |
+| Vendor / tool invoices or dashboards | `_assets/YYYY-MM/vendors/` |
+| Anything else | `_assets/YYYY-MM/misc/` |
 
 ## Tips
 

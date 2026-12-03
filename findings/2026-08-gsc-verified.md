@@ -2,14 +2,14 @@
 
 **Date:** 2026-08-25  
 **Site:** https://www.dougwilsonlaw.com/  
-**Asset:** `_assets/gsc/2026-08-25_gsc-verified-squarespace.png`
+**Asset:** `_assets/2026-08/gsc/2026-08-25_gsc-verified-squarespace.png`
 
 ## Confirmed
 
 - Property is **verified** with Google Search Console.
 - Verification path: **Squarespace ↔ GSC partnership**.
 - Sitemap `/sitemap.xml` submitted · **Success** · 4 pages discovered  
-  (evidence: `_assets/gsc/2026-08-25_gsc-sitemaps-success.png`).
+  (evidence: `_assets/2026-08/gsc/2026-08-25_gsc-sitemaps-success.png`).
 
 ## Optional later
 

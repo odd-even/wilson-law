@@ -1,0 +1,84 @@
+/* O+E chart extensions — simple comparison bars, match report tokens */
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.25rem;
+  margin-top: 1.5rem;
+}
+.chart-card {
+  background: var(--oe-white);
+  border: var(--oe-line-w) solid var(--oe-line);
+  border-radius: var(--oe-radius);
+  padding: 1.35rem 1.5rem 1.5rem;
+}
+.chart-grid > .chart-card { margin-top: 0; }
+.chart-card--wide { grid-column: 1 / -1; }
+.report-section--dark .chart-card {
+  background: #111;
+  border-color: #333;
+}
+.chart-card__title {
+  margin: 0 0 0.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.chart-card__meta {
+  margin: 0 0 1.1rem;
+  font-size: 0.78rem;
+  color: var(--oe-gray-2);
+  letter-spacing: 0.02em;
+}
+.report-section--dark .chart-card__meta { color: #9aa0a6; }
+
+.bar-chart { display: flex; flex-direction: column; gap: 0.85rem; }
+.bar-row {
+  display: grid;
+  grid-template-columns: minmax(5.5rem, 9rem) 1fr auto;
+  gap: 0.75rem 1rem;
+  align-items: center;
+}
+.bar-row__label {
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+.bar-row__track {
+  height: 1.65rem;
+  background: var(--oe-gray-line);
+  border-radius: 999px;
+  overflow: hidden;
+  position: relative;
+}
+.report-section--dark .bar-row__track { background: #222; }
+.bar-row__fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--oe-blue);
+  min-width: 2px;
+  transition: width 0.8s ease;
+}
+.bar-row__fill--mint { background: var(--oe-mint); }
+.bar-row__fill--green { background: var(--oe-green); }
+.bar-row__fill--muted { background: #9aa0a6; }
+.bar-row__value {
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  min-width: 4.5rem;
+  text-align: right;
+}
+.bar-row__delta {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--oe-gray-2);
+}
+.bar-row__delta--up { color: var(--oe-green); }
+.bar-row__delta--down { color: #6b6f76; }
+
+@media (max-width: 720px) {
+  .chart-grid { grid-template-columns: 1fr; }
+  .bar-row { grid-template-columns: 1fr auto; gap: 0.35rem 0.75rem; }
+  .bar-row__label { grid-column: 1 / -1; }
+}

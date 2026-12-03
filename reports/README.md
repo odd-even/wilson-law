@@ -37,4 +37,4 @@ HTML reports for Wilson Law use a **web-native** layout inspired by the Legacy A
 
 Atmosphere: soft page gradients, section motion (respects `prefers-reduced-motion`), hover lift on stats/shots.
 
-Reference PDF (look only): `_assets/misc/SEO_Report_Legacy-Advisors_R3_design-ref.pdf`
+Reference PDF (look only): `_assets/reference/misc/SEO_Report_Legacy-Advisors_R3_design-ref.pdf`

@@ -1,7 +1,7 @@
 # Findings — Google Search Console sitemap
 
 **Date:** 2026-08-25  
-**Asset:** `_assets/gsc/2026-08-25_gsc-sitemaps-success.png`  
+**Asset:** `_assets/2026-08/gsc/2026-08-25_gsc-sitemaps-success.png`  
 **Source:** Google Search Console → Sitemaps (full-res via `drop/`)
 
 ## Result

@@ -2,7 +2,7 @@
 
 **Period:** Jul 27 – Aug 25, 2026  
 **Source:** Squarespace Analytics → Engagement → Site Content  
-**Asset:** `_assets/squarespace/2026-08-25_engagement-site-content.png`
+**Asset:** `_assets/2026-08/squarespace/2026-08-25_engagement-site-content.png`
 
 ## Site averages
 

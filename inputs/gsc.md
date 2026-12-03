@@ -7,8 +7,8 @@
 
 ## Evidence
 
-- `_assets/gsc/2026-08-25_gsc-verified-squarespace.png` — property verified
-- `_assets/gsc/2026-08-25_gsc-sitemaps-success.png` — `/sitemap.xml` submitted · **Success** · 4 pages · last read Aug 25, 2026
+- `_assets/2026-08/gsc/2026-08-25_gsc-verified-squarespace.png` — property verified
+- `_assets/2026-08/gsc/2026-08-25_gsc-sitemaps-success.png` — `/sitemap.xml` submitted · **Success** · 4 pages · last read Aug 25, 2026
 
 ## Notes
 
