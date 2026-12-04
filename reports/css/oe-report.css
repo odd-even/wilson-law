@@ -833,6 +833,102 @@ a.kw:hover {
   gap: 1.75rem 2.75rem;
 }
 
+/* ---------- Action cards (firm asks) ---------- */
+
+.action-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 0.25rem;
+}
+
+.action-card {
+  padding: 1.5rem 1.5rem 1.6rem;
+  border: 2px solid var(--oe-black);
+  border-radius: var(--oe-radius);
+  background: #fff;
+}
+
+.action-card--rec {
+  border-width: 1px;
+  border-color: var(--oe-gray-line);
+  background: #fafafa;
+}
+
+.action-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.action-card__badge {
+  display: inline-block;
+  margin: 0;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--oe-black);
+  border-radius: 999px;
+}
+
+.action-card__badge--rec {
+  color: var(--oe-black);
+  background: transparent;
+  border: 1px solid var(--oe-gray-3);
+}
+
+.action-card__num {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--oe-gray-2);
+  flex-shrink: 0;
+}
+
+.action-card__title {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--oe-black);
+}
+
+.action-card__why {
+  margin: 0 0 1.1rem;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--oe-gray-1);
+}
+
+.action-card__step {
+  margin: 0;
+  padding: 0.85rem 1rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--oe-black);
+  background: rgba(84, 171, 229, 0.12);
+  border-left: 3px solid var(--oe-blue);
+  border-radius: 0 12px 12px 0;
+}
+
+.action-card--rec .action-card__step {
+  background: rgba(0, 0, 0, 0.04);
+  border-left-color: var(--oe-gray-3);
+}
+
+.action-card__step strong {
+  font-weight: 600;
+}
+
 /* ---------- Wilson review / approval ---------- */
 
 .wilson-review-stack {
