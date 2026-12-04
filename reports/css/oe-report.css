@@ -929,6 +929,16 @@ a.kw:hover {
   font-weight: 600;
 }
 
+.action-card__step a {
+  color: var(--oe-blue-deep);
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.action-card__step a:hover {
+  color: var(--oe-blue);
+}
+
 /* ---------- Wilson review / approval ---------- */
 
 .wilson-review-stack {
