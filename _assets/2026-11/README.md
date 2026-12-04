@@ -31,3 +31,4 @@ Website traffic switched from Squarespace Analytics to GA4 this month (property 
 ## `reviews/`
 
 - [x] `reviews-overview` — 4.2★ / 25 (October: 4.2★ / 24)
+- [x] `2026-12-04_google-review-card.pdf` — print card QR → `https://g.page/r/CewLQpGPheMlEAI/review`
